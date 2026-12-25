@@ -52,7 +52,7 @@ function clean(cell = "") {
 function scrubNotes(s) {
   return s
     .replace(/Santai exploration/gi, "Work exploration")
-    .replace(/\s*\bSantai\b/gi, "")
+    .replace(/\s*\b(Santai|Dispel)\b/gi, "")
     .replace(/\s{2,}/g, " ")
     .replace(/^\s*([a-z])/, (m) => m.toUpperCase())
     .trim();
