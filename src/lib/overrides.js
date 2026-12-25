@@ -77,4 +77,7 @@ export const categoryFixes = {
   "Expo": "App builders",
   "Microsoft Power Platform": "App builders",
   "Uptime Kuma": "Observability & data",
+  "Medium": "Productivity",
+  "Gravatar": "Productivity",
+  "Overleaf": "Productivity",
 };

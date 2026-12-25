@@ -222,4 +222,9 @@
 | [Bitwarden](https://bitwarden.com/) | Yes | Password manager and passkeys | Personal |
 | [Nginx](https://nginx.org/) | Yes | Web server | Santai work |
 | [1Password](https://1password.com/) | Yes | Password manager and passkeys | Dispel work |
+| [FastMCP](https://gofastmcp.com/) | Yes | Building MCP servers | Personal MCP server |
+| [Medium](https://medium.com/) | Yes | Publishing articles | Personal articles |
+| [Gravatar](https://gravatar.com/) | Yes | One profile across sites | Personal |
+| [Overleaf](https://www.overleaf.com/) | Yes | LaTeX document editor | \- |
+| [Resend](https://resend.com/) | Yes | Email API for developers | \- |
 
