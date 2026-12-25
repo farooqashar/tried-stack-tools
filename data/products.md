@@ -227,4 +227,11 @@
 | [Gravatar](https://gravatar.com/) | Yes | One profile across sites | Personal |
 | [Overleaf](https://www.overleaf.com/) | Yes | LaTeX document editor | \- |
 | [Resend](https://resend.com/) | Yes | Email API for developers | \- |
+| [Upptime](https://upptime.js.org/) | Yes | Uptime monitor and status page | \- |
+| [Dozzle](https://dozzle.dev/) | Yes | Docker log viewer | \- |
+| [Deepgram](https://deepgram.com/) | No | Speech-to-text and voice agents | \- |
+| [Prometheus](https://prometheus.io/) | No | Metrics and monitoring | \- |
+| [Honcho](https://honcho.dev/) | No | Open-source memory for AI agents | \- |
+| [Firecrawl](https://www.firecrawl.dev/) | No | Web scraping for AI agents | \- |
+| [K3s](https://k3s.io/) | Yes | Lightweight Kubernetes | \- |
 

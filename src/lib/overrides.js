@@ -80,4 +80,8 @@ export const categoryFixes = {
   "Medium": "Productivity",
   "Gravatar": "Productivity",
   "Overleaf": "Productivity",
+  "Upptime": "Observability & data",
+  "Dozzle": "Observability & data",
+  "Prometheus": "Observability & data",
+  "Firecrawl": "Dev tools & infra",
 };
