@@ -4,13 +4,13 @@
 | :---: | ----- | :---: | :---: |
 | [Ollama](https://ollama.com/) | Yes | Running local models | On personal Mac |
 | [OpenCode](https://opencode.com/)  | Yes | LLM  | On personal Mac \+ with Santai work |
-| [OpenClaw](https://openclaw.ai/)  | Yes | Agents | On personal Mac |
+| [OpenClaw](https://openclaw.ai/)  | Yes | Agents | Personal server; Discord \+ Slack bot |
 | [Warp](https://www.warp.dev/)  | Yes | Terminal and cloud software factories | On personal Mac |
 | [OpenRouter](https://openrouter.ai/)  | Yes | LLM gateway | Personal account |
 | [GitHub](https://github.com/)  | Yes | Git implementation/file source control | Personal \+ school \+ work |
 | [GitLab](https://gitlab.com/)  | Yes | Git implementation/file source control | work |
-| [BitBucket](https://bitbucket.org/)  | No | Git implementation/file source control | \- |
-| [Textual](https://textual.textualize.io/) | Yes | TUI/terminal UI-related | Some Santai work |
+| [BitBucket](https://bitbucket.org/)  | Yes | Git implementation/file source control | Personal |
+| [Textual](https://textual.textualize.io/) | Yes | TUI/terminal UI-related | Some Santai work \+ personal CLI |
 | [Neovim](https://neovim.io/)  | No | Terminal text editor | \- |
 | [LMStudio](https://lmstudio.ai/) | No | Local AI | \- |
 | [Vim](https://www.vim.org/)  | Yes | Text editor | \- |
@@ -64,13 +64,13 @@
 | [Kubernetes](https://kubernetes.io/) | Yes | Production-level container orchestration | Work |
 | [Terraform](https://www.terraform.io/)  | Yes | Infrastructure as Code  | Work |
 | [Supabase](https://supabase.com/)  | Yes | Postgres development/database platform | Personal project |
-| [Caddy](https://caddyserver.com/docs/) | Yes | Web Server | \- |
+| [Caddy](https://caddyserver.com/docs/) | Yes | Web Server | Personal servers |
 | [Kata Containers](https://katacontainers.io/) | No | Isolated container runtime | \- |
 | [Google Apps Script](https://developers.google.com/apps-script) | Yes | G-suite automation | Personal automations |
 | [Make](https://www.make.com/en) | Yes | Visual AI automation platform | Slack \+ Google Docs integration testing |
 | [Strands Agents](https://strandsagents.com/) | No | The open source agent harness SDK | \- |
 | [Greptile](https://www.greptile.com/) | No | AI Code Reviewer | \- |
-| [NotebookLM](https://notebooklm.google/) | No | AI Research Tool via Google | \- |
+| [NotebookLM](https://notebooklm.google/) | Yes | AI Research Tool via Google | \- |
 | [Obsidian](https://obsidian.md/) | Yes | App for private notes | Desktop app |
 | [Roomote](https://roomote.dev/) | No | AI engineer | \- |
 | [Framer](https://www.framer.com/) | No | Website Building | \- |
@@ -177,7 +177,7 @@
 | [Langfuse](https://langfuse.com/) | No | LLM observability | \- |
 | [Canva](https://www.canva.com/) | Yes | Design | Personal |
 | [IFTTT](https://ifttt.com/) | Yes | Automation | Personal |
-| [Slack](https://slack.com/) | Yes | Team chat and integrations | Santai work |
+| [Slack](https://slack.com/) | Yes | Team chat and integrations | Santai work \+ personal |
 | [Discord](https://discord.com/) | Yes | Community chat and bots | Personal projects |
 | [Astro](https://astro.build/) | Yes | Website framework | Personal site |
 | [OpenTelemetry](https://opentelemetry.io/) | Yes | Observability standard | Personal project |
@@ -220,7 +220,7 @@
 | [PostHog](https://posthog.com/) | Yes | Product analytics | Santai Work |
 | [Elasticsearch](https://www.elastic.co/elasticsearch) | Yes | Search engine | Want to try again |
 | [Bitwarden](https://bitwarden.com/) | Yes | Password manager and passkeys | Personal |
-| [Nginx](https://nginx.org/) | Yes | Web server | Santai work |
+| [Nginx](https://nginx.org/) | Yes | Web server | Santai work \+ personal |
 | [1Password](https://1password.com/) | Yes | Password manager and passkeys | Dispel work |
 | [FastMCP](https://gofastmcp.com/) | Yes | Building MCP servers | Personal MCP server |
 | [Medium](https://medium.com/) | Yes | Publishing articles | Personal articles |
@@ -234,4 +234,10 @@
 | [Honcho](https://honcho.dev/) | No | Open-source memory for AI agents | \- |
 | [Firecrawl](https://www.firecrawl.dev/) | No | Web scraping for AI agents | \- |
 | [K3s](https://k3s.io/) | Yes | Lightweight Kubernetes | \- |
+| [LaunchDarkly](https://launchdarkly.com/) | Yes | Feature flags | Dispel Work |
+| [Parallel](https://parallel.ai/) | Yes | Web search for AI agents | Personal OpenClaw bot |
+| [PyPI](https://pypi.org/) | Yes | Publishing Python packages | Personal CLI |
+| [uv](https://docs.astral.sh/uv/) | Yes | Python package manager | Personal CLI |
+| [Coveralls](https://coveralls.io/) | Yes | Test coverage tracking | Personal CLI |
+| [Voyage AI](https://www.voyageai.com/) | Yes | Embedding models for search | Personal MCP server |
 
