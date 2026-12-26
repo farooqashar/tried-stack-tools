@@ -3,7 +3,7 @@
 | Tool | Tried | Purpose/Idea | Notes |
 | :---: | ----- | :---: | :---: |
 | [Ollama](https://ollama.com/) | Yes | Running local models | On personal Mac |
-| [OpenCode](https://opencode.com/)  | Yes | LLM  | On personal Mac \+ with Santai work |
+| [OpenCode](https://opencode.ai/)  | Yes | LLM  | On personal Mac \+ with Santai work |
 | [OpenClaw](https://openclaw.ai/)  | Yes | Agents | Personal server; Discord \+ Slack bot |
 | [Warp](https://www.warp.dev/)  | Yes | Terminal and cloud software factories | On personal Mac |
 | [OpenRouter](https://openrouter.ai/)  | Yes | LLM gateway | Personal account |
@@ -14,7 +14,7 @@
 | [Neovim](https://neovim.io/)  | No | Terminal text editor | \- |
 | [LMStudio](https://lmstudio.ai/) | No | Local AI | \- |
 | [Vim](https://www.vim.org/)  | Yes | Text editor | \- |
-| [Wabi](https://wabi.com/)  | Yes | Micro apps on phone | Santai exploration |
+| [Wabi](https://wabi.ai/)  | Yes | Micro apps on phone | Santai exploration |
 | [CodeRabbit](https://coderabbit.ai/)  | Yes | AI code reviewer | Personal GitHub repos |
 | [Pika](https://pika.art/)  | Yes | Personal AI agent | Not working after onboarding though |
 | [Replit](https://replit.com/)  | Yes | AI software development all-in-one | Few side projects \+ Santai exploration |
@@ -50,7 +50,7 @@
 | [Paper.design](https://paper.design/) | No | Design and AI | \- |
 | [Magicpatterns](https://www.magicpatterns.com/) | No | AI and features and design and frontend | \- |
 | [Vibecode](https://www.vibecodeapp.com/) | No | Vibe code mobile and web apps | \- |
-| Contex.ai | No | AI agents; got compromised in April 2026 | \- |
+| [Context.ai](https://www.context.ai/) | No | AI agents; got compromised in April 2026 | \- |
 | [Tolaria](https://tolaria.md/) | No | Context | \- |
 | [LiveKit](https://docs.livekit.io/intro/overview/) | No | The platform for voice, video, and physical AI agents. | \- |
 | [Gemini Code Assist](https://codeassist.google/) | Yes | Coding agent via Google | \- |
@@ -94,7 +94,7 @@
 | [Cerebras AI](https://cerebras.ai/) | Yes | Inference | \- |
 | [Granola](https://www.granola.so/) | Yes | AI Meeting Notes | \- |
 | [Stripe](https://stripe.com/) | Yes | Agent Wallet Link | Stripe Developer Meetup NY |
-| [Duckbill](https://www.duckbillmoney.com/) | No | AI \+ human combo to get stuff done | FoundersCard deal |
+| [Duckbill](https://getduckbill.com/) | No | AI \+ human combo to get stuff done | FoundersCard deal |
 | [Quayside](https://quayside.app/) | No | Collaborative productivity  | \- |
 | [Files.md](https://files.md/) | No | Local files and knowledge base system | \- |
 | [Bolt](https://bolt.new/) | No | Artifact building AI tool | \- |
@@ -106,7 +106,7 @@
 | [GPT Models](https://chatgpt.com/) | Yes | LLM | \- |
 | [Claude Models](https://claude.ai/) | Yes | LLM | \- |
 | [Qwen Models](https://qwenlm.github.io/) | Yes | LLM | \- |
-| [Muse Wonder](https://wonder.muse.ai/) | No | LLM | \- |
+| [Muse Wonder](https://dev.meta.ai/models/muse-wonder) | No | LLM | \- |
 | [MiniMax Models](https://www.minimaxi.com/) | Yes | LLM and Agents | \- |
 | [Mermaid](https://mermaid.js.org/) | No | Diagramming and charting tool | \- |
 | [Roboflow](https://roboflow.com/) | No | Computer vision for developers | \- |
@@ -114,8 +114,8 @@
 | [Jaseci](https://www.jaseci.org/) | No | AI-Native Full-Stack language | \- |
 | [Superhuman](https://superhuman.com/) | No | AI productivity | \- |
 | [You](https://you.com/) | No | Web Search APIs for AI | \- |
-| Hermes | No | AI agent | \- |
-| QM | No | YC Agent Harness | \- |
+| [Hermes](https://hermesagent.com/) | No | AI agent | \- |
+| [QM](https://labs.ycombinator.com/qm) | No | YC Agent Harness | \- |
 | [Pi](https://hey.pi.ai/) | No | Emotional AI | \- |
 | [Pi Coding Agent](https://pi.dev/) | No | Coding Agent/Harness | \- |
 | [Langwatch AI](https://langwatch.ai/) | Yes | AI agents observability | \- |
@@ -127,33 +127,33 @@
 | [Tuba.AI](https://tuba.ai/) | No | Workflow Builder in AI Computer Vision | \- |
 | [Discourse](https://www.discourse.org/) | No | Tech Communities | \- |
 | [SuperApp.Chat](https://superapp.chat/) | No | The AI collaboration super app | \- |
-| Capacity | No | Apps Builder | \- |
+| [Capacity](https://capacity.so/) | No | Apps Builder | \- |
 | [Something](https://trysomething.sh/) | No | AI Apps Builder | \- |
 | [Air](https://air.inc/) | No | AI Content | \- |
 | [Gamma](https://gamma.app/) | No | AI Presentation | \- |
 | [ClickHouse](https://clickhouse.com/) | Yes | Real-time analytics and AI observability | OpenHouse NYC Conference |
 | [Meta Muse](https://muse.ai/) | Yes | AI agent, LLM and coding | Proactive daily things |
-| Instinct Agent | Yes | AI Agent – iMessage | Daily things |
-| Jev | No | LLM | \- |
+| [Instinct Agent](https://instinct.com/) | Yes | AI Agent – iMessage | Daily things |
+| [Jev](https://typesafe.ai/) | No | LLM | \- |
 | [Fish Audio](https://fish.audio/) | No | LLM/AI-Speech-Text | \- |
 | [Emergent](https://app.emergent.sh/) | Yes | Vibe code apps and websites | \- |
 | [Vitara](https://vitara.ai/) | Yes | Vibecoding apps | \- |
 | [Hark AI](http://hark.com) | Yes | AI Agent | \- |
 | [Slack Intern](https://tryslackintern.com/) | No | Slack AI Agent | \- |
 | [Agora](https://www.agora.io/en/) | No | Voice AI | \- |
-| Tessl | Yes | AI Software Factory | AIDevCon |
-| Todoist | No | Personal Productivity | \- |
-| TinyFish | Yes | Web Search for AI | \- |
-| GoDaddy Airo | Yes | Build with AI | \- |
-| Google AI Studio | Yes | Development platform | \- |
-| FlutterFlow | No | Build and Design with AI | \- |
-| Ionos | No | Create websites and apps | \- |
-| Hostinger | No | Build and host things | \- |
-| Zite | No | AI powered app builder | \- |
-| Dyad | No | Open source AI app builder | \- |
-| Rocket | No | Vibe solution platform | \- |
-| Runta | No | AI Agent Orchestration Layer | \- |
-| Sevalla | No | Hosting platform | \- |
+| [Tessl](https://tessl.io/) | Yes | AI Software Factory | AIDevCon |
+| [Todoist](https://www.todoist.com/) | No | Personal Productivity | \- |
+| [TinyFish](https://www.tinyfish.ai/) | Yes | Web Search for AI | \- |
+| [GoDaddy Airo](https://www.godaddy.com/airo) | Yes | Build with AI | \- |
+| [Google AI Studio](https://aistudio.google.com/) | Yes | Development platform | \- |
+| [FlutterFlow](https://flutterflow.io/) | No | Build and Design with AI | \- |
+| [Ionos](https://www.ionos.com/) | No | Create websites and apps | \- |
+| [Hostinger](https://www.hostinger.com/) | No | Build and host things | \- |
+| [Zite](https://www.zite.com/) | No | AI powered app builder | \- |
+| [Dyad](https://www.dyad.sh/) | No | Open source AI app builder | \- |
+| [Rocket](https://www.rocket.new/) | No | Vibe solution platform | \- |
+| [Runta](https://runta.com/) | No | AI Agent Orchestration Layer | \- |
+| [Sevalla](https://sevalla.com/) | No | Hosting platform | \- |
 | [Devin](https://devin.ai/) | Yes | AI coding agent and reviewer | Personal GitHub repos |
 | [Cloudflare](https://www.cloudflare.com/) | Yes | Hosting and infrastructure | Personal \+ Santai work |
 | [Netlify](https://www.netlify.com/) | Yes | Hosting | Personal site |
@@ -240,4 +240,12 @@
 | [uv](https://docs.astral.sh/uv/) | Yes | Python package manager | Personal CLI |
 | [Coveralls](https://coveralls.io/) | Yes | Test coverage tracking | Personal CLI |
 | [Voyage AI](https://www.voyageai.com/) | Yes | Embedding models for search | Personal MCP server |
+| [React](https://react.dev/) | Yes | Web interface library | Personal projects |
+| [Svelte](https://svelte.dev/) | Yes | Web framework | Personal chatbot |
+| [Bun](https://bun.com/) | Yes | JavaScript runtime | Personal projects |
+| [Three.js](https://threejs.org/) | Yes | 3D graphics in the browser | Personal projects |
+| [D3.js](https://d3js.org/) | Yes | Charts and maps in the browser | Personal projects |
+| [SQLite](https://sqlite.org/) | Yes | Small file-based database | Personal projects |
+| [Playwright](https://playwright.dev/) | Yes | Browser testing and automation | GitHub cleaning agent |
+| [rclone](https://rclone.org/) | Yes | File sync to cloud storage | Personal Mac backup |
 
