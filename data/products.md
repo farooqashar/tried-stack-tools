@@ -37,7 +37,7 @@
 | [Claude Agents SDK](https://code.claude.com/docs/en/agent-sdk/overview) | Yes | Agents via code via Anthropic | \- |
 | [Tor Browser](https://www.torproject.org/download/) | No | Privacy browser | \- |
 | [Cluely](https://cluely.com/) | No | AI for meetings | \- |
-| [Claude Code](https://claude.ai/new) | Yes | Coding agent via Anthropic | For work Santai |
+| [Claude Code](https://claude.ai/new) | Yes | Coding agent via Anthropic | For work Santai \+ personal |
 | [Codex](https://chatgpt.com/codex) | Yes | Coding agent via OpenAI | For work Santai |
 | [Relay.app](https://www.relay.app/) | Yes | AI Workflows | \- |
 | [Dust](https://dust.tt/) | No | OS for Agents | \- |
